@@ -115,10 +115,10 @@ The demonstration of the working software increment will be a finished applicati
 For this sprint, we focused on improving quality of life features and bug fixes. This sprint was focused on getting a working product and ensuring the document was complete because it was our last sprint of the semester. 
 
 ## Other Resources 
-[Home](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki)    
-[Domain Model](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Domain-Model)   
-[Non-Functional Requirements](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Non%E2%80%90Functional-Requirements)    
-[Problem Statement](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Problem-Statement)   
-[Software Design](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Software-Design)     
-[User Stories](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/User-Stories)    
-[Verification and Validation](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Verification-and-Validation)
+[Home](https://github.com/VSanchez33/PackItUp/wiki)   
+[Domain Model](https://github.com/VSanchez33/PackItUp/wiki/Domain-Model)    
+[Non-Functional Requirements](https://github.com/VSanchez33/PackItUp/wiki/Non%E2%80%90Functional-Requirements)    
+[Problem Statement](https://github.com/VSanchez33/PackItUp/wiki/Problem-Statement)   
+[Software Design](https://github.com/VSanchez33/PackItUp/wiki/Software-Design)   
+[Sprints](https://github.com/VSanchez33/PackItUp/wiki/Sprints)    
+[Verification and Validation](https://github.com/VSanchez33/PackItUp/wiki/Verification-and-Validation)
