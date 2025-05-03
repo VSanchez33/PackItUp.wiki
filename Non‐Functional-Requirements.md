@@ -24,10 +24,10 @@ Our application is a basic inventory system. There is only a basic level of usab
 Our system needs to be reliable on a non-wifi system. It needs to work whenever the user wishes to add, delete or check information about their belongings. It needs to be readily accessible in the case of needing access to the inventory of items.   
 
 ## Other Resources 
-[Home](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki)    
-[Domain Model](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Domain-Model)      
-[Problem Statement](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Problem-Statement)   
-[Software Design](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Software-Design)   
-[Sprints](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Sprints)    
-[User Stories](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/User-Stories)    
-[Verification and Validation](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Verification-and-Validation)
+[Home](https://github.com/VSanchez33/PackItUp/wiki)   
+[Domain Model](https://github.com/VSanchez33/PackItUp/wiki/Domain-Model)       
+[Problem Statement](https://github.com/VSanchez33/PackItUp/wiki/Problem-Statement)   
+[Software Design](https://github.com/VSanchez33/PackItUp/wiki/Software-Design)   
+[Sprints](https://github.com/VSanchez33/PackItUp/wiki/Sprints)    
+[User Stories](https://github.com/VSanchez33/PackItUp/wiki/User-Stories)    
+[Verification and Validation](https://github.com/VSanchez33/PackItUp/wiki/Verification-and-Validation)
