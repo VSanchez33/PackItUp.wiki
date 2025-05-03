@@ -85,10 +85,10 @@ Our product will also be a great way to keep general belongings organized. You w
 We aim to offer a simple and easy to iterate tool that can be used to keep track of your belongings. This product will also be easy to find and keep track of unlike keeping a pen and paper and having to remember where it was kept.   
 
 ## Other Resources 
-[Home](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki)    
-[Domain Model](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Domain-Model)   
-[Non-Functional Requirements](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Non%E2%80%90Functional-Requirements)      
-[Software Design](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Software-Design)   
-[Sprints](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Sprints)    
-[User Stories](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/User-Stories)    
-[Verification and Validation](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Verification-and-Validation)
+[Home](https://github.com/VSanchez33/PackItUp/wiki)   
+[Domain Model](https://github.com/VSanchez33/PackItUp/wiki/Domain-Model)    
+[Non-Functional Requirements](https://github.com/VSanchez33/PackItUp/wiki/Non%E2%80%90Functional-Requirements)     
+[Software Design](https://github.com/VSanchez33/PackItUp/wiki/Software-Design)   
+[Sprints](https://github.com/VSanchez33/PackItUp/wiki/Sprints)    
+[User Stories](https://github.com/VSanchez33/PackItUp/wiki/User-Stories)    
+[Verification and Validation](https://github.com/VSanchez33/PackItUp/wiki/Verification-and-Validation)
