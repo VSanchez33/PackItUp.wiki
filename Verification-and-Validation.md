@@ -18,10 +18,10 @@ We also focused on feedback from users. We allowed users to navigate the product
 Improvements Made: A key improvement made was the navigation made throughout the app. The product initially would use a double click to enter the editing mode of any of the elements and a button to open it. We received feedback to flip the two meaning it would be a double click to open and a button to edit. 
 
 ## Other Resources 
-[Home](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki)    
-[Domain Model](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Domain-Model)   
-[Non-Functional Requirements](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Non%E2%80%90Functional-Requirements)    
-[Problem Statement](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Problem-Statement)   
-[Software Design](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Software-Design)   
-[Sprints](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/Sprints)    
-[User Stories](https://github.com/NMSU-CS-CS371/cs371-sp2025-teamproject-pack-it-up/wiki/User-Stories)    
+[Home](https://github.com/VSanchez33/PackItUp/wiki)   
+[Domain Model](https://github.com/VSanchez33/PackItUp/wiki/Domain-Model)    
+[Non-Functional Requirements](https://github.com/VSanchez33/PackItUp/wiki/Non%E2%80%90Functional-Requirements)    
+[Problem Statement](https://github.com/VSanchez33/PackItUp/wiki/Problem-Statement)   
+[Software Design](https://github.com/VSanchez33/PackItUp/wiki/Software-Design)   
+[Sprints](https://github.com/VSanchez33/PackItUp/wiki/Sprints)    
+[User Stories](https://github.com/VSanchez33/PackItUp/wiki/User-Stories)    
